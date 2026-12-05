@@ -15,7 +15,7 @@ Log in and request a Customized Data Packet for All Data Cluster and generate th
 Clone the repository to your Raspi
 
 ```
-cd /eudaportal
+cd /eudata
 nano .env
 ```
 inside the .env File:
