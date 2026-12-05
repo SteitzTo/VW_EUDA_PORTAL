@@ -14,11 +14,37 @@ Log in and request a Customized Data Packet for All Data Cluster and generate th
 
 Clone the repository to your Raspi
 
+```
+cd /eudaportal
+nano .env
+```
+inside the .env File:
 Edit the .env with your Login Credentials from the EUDA Portal
 
-In the Terminal use : python3 eudata_download.py
+```
+VW_USER=[YOUREMAIL]
+VW_PASSWORD=[YOURPASSWORD]
+VW_BRAND=CUPRA
+VW_COUNTRY=de
+VW_LANGUAGE=de
+```
+STRG-O to Save, STRG-X to exit the nano editor.
 
-Now the Zip File with your Data is download to your PC
+
+
+
+In the Terminal use : 
+```
+python3 eudata_download.py
+```
+
+Now the Zip File with your Data is download to your PC and stores in the Folder /zips"
+
+Ff you want to automatic download ever 15 mins use a cronjob to trigger the script.
+
+
+
+
 
 
 
