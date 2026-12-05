@@ -44,6 +44,13 @@ Now the Zip File with your Data is download to your PC and stores in the Folder 
 
 If you want to automatic download ever 15 minutes, use a cronjob to trigger the script.
 
+# Credits
+
+This Connector ist based on Jernej Fijačko CarConnectivity-connector-vw-eu-data-act
+(https://github.com/mikrohard/CarConnectivity-connector-vw-eu-data-act)
+and are modified with Claudecode to my needs.
+
+Thank you Jernej
 
 
 
