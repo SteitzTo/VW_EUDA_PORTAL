@@ -1,28 +1,29 @@
-# VW_EUDA_PORTAL
+# VW_EUDA_PORTAL Data Connector
 
-Dataconnector for the VW Concern EUDA PORTAL to downllad the ZIP File.
+Dataconnector for the VW Concern EUDA PORTAL to download the ZIP File with your Cardata.
 
 # VW EUDA PORTAL
 
-To Downlaod your Data you have to register at the VW EUDA Portal (https://eu-data-act.vwgroup-datahub.com/de/de/login.html)
+To dowload your Data you have to register at the VW EUDA Portal (https://eu-data-act.vwgroup-datahub.com/de/de/login.html)
 
-Register your Account and chose your CarBrand and register your Car
+Register your Account and choose your CarBrand and register your Car.
 
-Log in and request a Customized Data Packet for All Data Cluster and generate that File every 15 mins. 
+Log in and request a Customized Data Packet for All Data Cluster and generate that file every 15 minutes.
 
-# Install Eudadata
+# Install Eudata
 
 Clone the repository to your Raspi
+switch to:
 
 ```
 cd /eudata
 nano .env
 ```
 inside the .env File:
-Edit the .env with your Login Credentials from the EUDA Portal
+Edit the .env with your Login credentials from the EUDA Portal.
 
 ```
-VW_USER=[YOUREMAIL]
+VW_USER=[YOURE-MAIL]
 VW_PASSWORD=[YOURPASSWORD]
 VW_BRAND=CUPRA
 VW_COUNTRY=de
@@ -38,9 +39,9 @@ In the Terminal use :
 python3 eudata_download.py
 ```
 
-Now the Zip File with your Data is download to your PC and stores in the Folder /zips"
+Now the Zip File with your Data is download to your PC and stores in the Folder /zips.
 
-Ff you want to automatic download ever 15 mins use a cronjob to trigger the script.
+If you want to automatic download ever 15 minutes, use a cronjob to trigger the script.
 
 
 
