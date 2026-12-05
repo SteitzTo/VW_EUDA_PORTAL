@@ -19,9 +19,10 @@ switch to:
 cd /eudata
 nano .env
 ```
-inside the .env File:
+
 Edit the .env with your Login credentials from the EUDA Portal.
 
+inside the .env File:
 ```
 VW_USER=[YOURE-MAIL]
 VW_PASSWORD=[YOURPASSWORD]
@@ -36,7 +37,7 @@ STRG-O to Save, STRG-X to exit the nano editor.
 
 In the Terminal use : 
 ```
-python3 eudata_download.py
+python3 eudata_download.py --ounce
 ```
 
 Now the Zip File with your Data is download to your PC and stores in the Folder /zips.
